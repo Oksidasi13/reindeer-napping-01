@@ -1,8 +1,8 @@
 # Caught Napping
 
 [![bounty](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df.svg)](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
-[![rank](https://make.fun/badge/Oksidasi13/reindeer-napping-01/rank.svg)](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
-[![reward](https://make.fun/badge/Oksidasi13/reindeer-napping-01/reward.svg)](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
+[![rank](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df/Oksidasi13/reindeer-napping-01/rank.svg)](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
+[![reward](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df/Oksidasi13/reindeer-napping-01/reward.svg)](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
 
 A wordless Christmas Eve gag drawn entirely in code: Santa's reindeer sprawled
 fast asleep in the snow, harness half on — chest strap buckled with bells, the
